@@ -1,0 +1,49 @@
+{
+  "name": "@local/dsh-comfortable-ops-ghostfix",
+  "version": "0.5.1",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kaifengssr/dsh-comfortable-ops.git"
+  },
+  "homepage": "https://github.com/kaifengssr/dsh-comfortable-ops",
+  "bugs": {
+    "url": "https://github.com/kaifengssr/dsh-comfortable-ops/issues"
+  },
+  "type": "module",
+  "description": "更舒服的操作：会话硬删除、设置与完整重启、工具计时气泡、更新提醒、防删除文件保护、自动计划模式。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "README.md",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-connection",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Enable the shipped plan-mode service used by the automatic plan setting.
+- id: plan-mode
+  disabled: false
+
+- insert:
+    - id: comfortable-ops-ghostfix
+      name: '@local/dsh-comfortable-ops-ghostfix'

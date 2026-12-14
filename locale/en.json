@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Comfortable operations",
+    "description": "Session delete and fold, plugin settings and restart, main-conversation tool timing and cancellation, update confirmation and ignore, file-color deletion guard, and automatic plan mode.",
+    "detail": "docs/DETAIL.md"
+  }
+}
