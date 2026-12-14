@@ -10,7 +10,7 @@ DSH 插件。对DSH平时操作比较难用的点进行了优化，如删除会�
 - **工具气泡**：主对话里工具在跑的时候，上面有计时显示该工具运行了多久，如果不想跑了能点 X 取消。
 - **更新**：能忽略左下角的更新提示。
 - **防删除**：四档，关 / 提示词自检 / Agent 自证 / 用户确认。
-- **自动计划**：开了以后，每次对话都会自动拉起一次任务模式，防止大肥鱼动不动就开始动手了。
+- **自动计划**：开了以后，默认模式下每个新请求前会自动进一次计划模式，防止大肥鱼一上来就动手；执行中插话不会再进一次。默认没开。
 
 ## 几个要知道的
 
@@ -18,6 +18,19 @@ DSH 插件。对DSH平时操作比较难用的点进行了优化，如删除会�
 - 兼容 `0.2.2-rc.5`；`0.3.0` 只做了接口适配，没实机装过。
 
 
+
+## 安装
+
+打开 DSH 侧栏的「插件」页，选择安装本地插件，指向解压后的包目录
+（或粘贴仓库的 git 地址）。Host 会直接加载；界面没出现就刷新页面，还不行再完全退出 DSH 重开。
+
+如果装了 dsh 命令行，也可以（手头有 tgz 时）：
+
+```
+dsh plugin add file:<绝对路径>\<插件包>.tgz
+```
+
+用 CLI 装完，重启 DSH 最稳。
 
 更多细节见 [docs/DETAIL.md](docs/DETAIL.md)。
 
@@ -39,13 +52,25 @@ A DSH plugin. It smooths over the parts of DSH that are annoying to use, like de
 - **Tool bubble**: When a tool is running in the main conversation, a timer above shows how long it's been running. If you don't want it to keep going, hit the X to cancel.
 - **Update**: Lets you ignore the update notice in the bottom-left.
 - **Delete protection**: Four levels: off / prompt-only self-check / agent self-check / user confirmation.
-- **Auto plan**: When it's on, every conversation automatically kicks off plan mode first, so the big fat fish doesn't just charge straight into doing things.
+- **Auto plan**: When it's on, every new request in default mode gets a plan-mode pass first, so the big fat fish doesn't charge straight into doing things. Messages sent while a turn is running don't add another plan. Off by default.
 
 ## A few things to know
 
 - Deleting doesn't check whether the session is currently running. If a file is locked and can't be removed, it reports an error; restart and delete again.
 - Works on `0.2.2-rc.5`; `0.3.0` only got interface-level adaptation, not a real install test.
 
+
+## Install
+
+Open the **Plugins** page in the DSH sidebar, choose to install a local plugin, and point it at the unzipped package directory (or paste the repository's git address). The host side loads it right away; if the UI doesn't show it, refresh the page. If it still doesn't, fully quit and reopen DSH.
+
+If you have the `dsh` CLI, you can also run (when you have a tgz):
+
+```
+dsh plugin add file:<absolute path>\<plugin package>.tgz
+```
+
+With the CLI, restart DSH afterwards to be safe.
 
 More details: [docs/DETAIL.md](docs/DETAIL.md).
 
