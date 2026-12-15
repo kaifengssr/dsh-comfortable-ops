@@ -6,7 +6,7 @@
  * carries settings, session actions and tool-call state.
  */
 window.__ModuleLoader__.load({
-  id: '@local/dsh-comfortable-ops-ghostfix',
+  id: 'dsh-comfortable-ops',
   factory(require) {
     const React = require('react')
     const h = React.createElement

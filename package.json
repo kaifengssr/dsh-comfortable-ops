@@ -1,7 +1,6 @@
 {
-  "name": "@local/dsh-comfortable-ops-ghostfix",
-  "version": "0.5.1",
-  "private": true,
+  "name": "dsh-comfortable-ops",
+  "version": "1.0.0",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -26,7 +25,9 @@
     "locale/*.json",
     "docs/DETAIL.md",
     "README.md",
-    "icon.svg"
+    "icon.svg",
+    "assets",
+    "screenshots.json"
   ],
   "engines": {
     "dsh": ">=0.2.2-rc.5"

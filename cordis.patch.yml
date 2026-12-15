@@ -4,4 +4,4 @@
 
 - insert:
     - id: comfortable-ops-ghostfix
-      name: '@local/dsh-comfortable-ops-ghostfix'
+      name: 'dsh-comfortable-ops'
